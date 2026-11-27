@@ -1,0 +1,9 @@
+source_key,description,unit,factor_kgco2e_per_unit,scope,category
+electricity,Grid electricity (India avg - verify CEA),kWh,0.71,2,Purchased electricity
+diesel,Diesel (generator/vehicles),litre,2.68,1,Stationary/mobile combustion
+petrol,Petrol,litre,2.31,1,Mobile combustion
+lpg,LPG,kg,2.98,1,Stationary combustion
+natural_gas,Natural gas,scm,2.0,1,Stationary combustion
+courier,Courier/freight spend,INR,0.0005,3,Transport & distribution
+business_travel,Business travel spend,INR,0.0004,3,Business travel
+purchased_materials,Purchased goods spend,INR,0.0006,3,Purchased goods

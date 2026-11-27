@@ -1,0 +1,7 @@
+action,cost_inr,annual_saving_inr,annual_co2e_saving_kg,applies_to
+Switch to LED lighting,40000,18000,2500,electricity
+Install 5 kW rooftop solar,300000,90000,6500,electricity
+Replace old motors with IE3,150000,45000,3200,electricity
+Fix compressed-air leaks,10000,15000,1800,electricity
+Servicing/efficient diesel generator,25000,12000,1500,diesel
+Switch LPG to PNG,20000,10000,900,lpg
